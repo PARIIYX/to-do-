@@ -1,0 +1,144 @@
+/* فونت و بک‌گراند */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: url('img/R.jpg') no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed; /* دسکتاپ */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px;
+}
+
+/* کانتینر */
+.container {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+}
+
+/* تیترها */
+.heading, .heading-2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* فرم ورودی */
+.input-field {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-field input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+}
+
+.input-field input:focus {
+  border-color: #6c63ff;
+  outline: none;
+}
+
+.input-field button {
+  background: #6c63ff;
+  color: #fff;
+  border: none;
+  padding: 0 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.input-field button:hover {
+  background: #574b90;
+  transform: scale(1.05);
+}
+
+/* لیست تسک‌ها */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-list li {
+  background: #f9f9f9;
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.task-list li:hover {
+  transform: translateX(5px);
+}
+
+/* بخش اطلاعات تسک */
+.task-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.task-info input[type="checkbox"] {
+  accent-color: #6c63ff;
+  transform: scale(1.2);
+}
+
+/* دکمه حذف */
+.delete {
+  background: transparent;
+  border: none;
+  color: #ff4d4d;
+  font-size: 18px;
+  cursor: pointer;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.delete:hover {
+  color: #d90429;
+  transform: scale(1.2);
+}
+
+/* 📱 Media Queries */
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+    background-attachment: scroll; /* موبایل */
+  }
+  .container {
+    max-width: 90%;
+    padding: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .input-field {
+    flex-direction: column;
+  }
+  .input-field button {
+    width: 100%;
+    padding: 10px;
+  }
+  .task-list li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .delete {
+    align-self: flex-end;
+    margin-top: 8px;
+  }
+}
